@@ -40,7 +40,7 @@
 
 ### 📌 Featured Projects
 
-- **[Ruspring](https://github.com/dannynavas11/ruspring-framework)** – A Spring-inspired IoC/DI framework for Rust: annotation-driven container, typed configuration, web runtime on axum, scheduling and SQLx data access.
+- **[Ruspring](https://github.com/danielnavas11/ruspring-framework)** – A Spring-inspired IoC/DI framework for Rust: annotation-driven container, typed configuration, web runtime on axum, scheduling and SQLx data access.
 
 ---
 
